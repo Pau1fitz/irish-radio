@@ -1,0 +1,5 @@
+First release.
+
+• 29 Irish stations, national and local
+• Background playback with lock screen controls
+• Search, favourites and a map of local stations
