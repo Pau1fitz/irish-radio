@@ -12,11 +12,11 @@ data class Station(
 
 val stations = listOf(
     // National
-    Station("rte-radio-1", "RTÉ Radio 1", "Dublin", 53.3215, -6.2311, national = true),
-    Station("rte-2fm", "RTÉ 2FM", "Dublin", 53.3215, -6.2311, national = true),
-    Station("rte-lyric-fm", "RTÉ lyric fm", "Limerick", 52.6638, -8.6267, national = true),
+    Station("rte-radio-1", "RTÉ Radio 1", "Dublin", 53.3215, -6.2311, national = true, logoUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcThkAXNCApfgKi2Ke4byK96xPOzMx3CAYCedJaIgaBs2g&s=10"),
+    Station("rte-2fm", "RTÉ 2FM", "Dublin", 53.3215, -6.2311, national = true, logoUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr6EdhiTLEgRgQKfTvsFzCTsiYZjU7yGlmQnFhkj8JSA&s=10"),
+    Station("rte-lyric-fm", "RTÉ lyric fm", "Limerick", 52.6638, -8.6267, national = true, logoUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR1hRVyCOKFbyBrJ6UYaYEUhelJsvb0O_GW5gCD-Q-XQg&s=10"),
     Station("rte-rnag", "RTÉ Raidió na Gaeltachta", "Casla, Co. Galway", 53.2817, -9.5622, national = true,
-        logoUrl = "https://upload.wikimedia.org/wikipedia/en/thumb/0/04/RT%C3%89_RnaG_2010.svg/330px-RT%C3%89_RnaG_2010.svg.png"),
+        logoUrl = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRgsoicTtmYf5LGUFAn2LnjiWe5gBdkXD7Os_gaMIgQnA&s=10"),
     Station("today-fm", "Today FM", "Dublin", 53.3498, -6.2603, national = true,
         logoUrl = "https://www.todayfm.com/i/android-icon-192x192.png"),
     Station("newstalk", "Newstalk", "Dublin", 53.3498, -6.2603, national = true,
