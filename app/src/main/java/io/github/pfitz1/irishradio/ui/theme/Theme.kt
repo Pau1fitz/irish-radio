@@ -16,6 +16,7 @@ private val LightColorScheme = lightColorScheme(
     onSurfaceVariant = TextMuted,
     outline = CardBorder,
     outlineVariant = CardBorder,
+    inversePrimary = Mint,
 )
 
 @Composable

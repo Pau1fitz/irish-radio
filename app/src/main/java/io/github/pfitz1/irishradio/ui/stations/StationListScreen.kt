@@ -20,12 +20,16 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
+import io.github.pfitz1.irishradio.data.Station
 import io.github.pfitz1.irishradio.data.stations
 import io.github.pfitz1.irishradio.ui.components.SearchBar
 import io.github.pfitz1.irishradio.ui.theme.IrishRadioTheme
 
 @Composable
-fun StationListScreen(modifier: Modifier = Modifier) {
+fun StationListScreen(
+    onStationClick: (Station) -> Unit,
+    modifier: Modifier = Modifier,
+) {
     var query by remember { mutableStateOf("") }
     var filter by remember { mutableStateOf(Filter.All) }
 
@@ -77,7 +81,7 @@ fun StationListScreen(modifier: Modifier = Modifier) {
             verticalArrangement = Arrangement.spacedBy(8.dp),
         ) {
             items(visible, key = { it.id }) { station ->
-                StationRow(station)
+                StationRow(station, onClick = { onStationClick(station) })
             }
         }
     }
@@ -87,6 +91,6 @@ fun StationListScreen(modifier: Modifier = Modifier) {
 @Composable
 fun StationListScreenPreview() {
     IrishRadioTheme {
-        StationListScreen()
+        StationListScreen(onStationClick = {})
     }
 }

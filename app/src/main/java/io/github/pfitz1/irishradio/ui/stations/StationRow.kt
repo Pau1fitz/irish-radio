@@ -2,6 +2,7 @@ package io.github.pfitz1.irishradio.ui.stations
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
@@ -20,12 +21,13 @@ import io.github.pfitz1.irishradio.data.Station
 import io.github.pfitz1.irishradio.ui.components.StationLogo
 
 @Composable
-fun StationRow(station: Station, modifier: Modifier = Modifier) {
+fun StationRow(station: Station, onClick: () -> Unit, modifier: Modifier = Modifier) {
     val shape = RoundedCornerShape(12.dp)
     Row(
         modifier = modifier
             .fillMaxWidth()
             .clip(shape)
+            .clickable(onClick = onClick)
             .background(MaterialTheme.colorScheme.surface)
             .border(1.dp, MaterialTheme.colorScheme.outline, shape)
             .padding(12.dp),
