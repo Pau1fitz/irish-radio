@@ -2,7 +2,7 @@ A simple, free and open-source app for listening to Irish radio. No ads, no trac
 
 <b>Features</b>
 <ul>
-<li>24 Irish stations, national and local</li>
+<li>29 Irish stations, national and local</li>
 <li>Keeps playing in the background, with controls on the lock screen and in the notification</li>
 <li>Search by station name or county</li>
 <li>Favourites: tick a station to keep it on the Favourites tab</li>
@@ -11,7 +11,7 @@ A simple, free and open-source app for listening to Irish radio. No ads, no trac
 
 <b>Stations</b>
 National: RTÉ Radio 1, RTÉ 2FM, RTÉ lyric fm, RTÉ Raidió na Gaeltachta, Today FM, Newstalk.
-Local: FM104, 98FM, SPIN 1038, Cork's 96FM, Red FM, Galway Bay FM, Live 95, WLR FM, Radio Kerry, Clare FM, Tipp FM, KCLR 96FM, LMFM, Shannonside, Northern Sound, Midwest Radio, Ocean FM, Highland Radio.
+Local: FM104, 98FM, SPIN 1038, Q102, Raidió na Life, Cork's 96FM, Red FM, C103, UCC 98.3FM, Galway Bay FM, Live 95, WLR FM, Radio Kerry, Clare FM, Tipp FM, KCLR 96FM, LMFM, Shannonside, Midlands 103, Northern Sound, Midwest Radio, Ocean FM, Highland Radio.
 
 <b>Privacy</b>
 No analytics, no crash reporting and no Google services. The app only connects to each station's own streaming server when you press play, and to GitHub Pages to load station logos. Favourites are stored only on your phone.

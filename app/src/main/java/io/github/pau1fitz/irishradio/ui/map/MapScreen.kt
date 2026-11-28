@@ -55,7 +55,7 @@ private val localStations = stations.filter { !it.national }
 
 private val MapPadding = 24.dp
 private val PinSize = 30.dp
-private const val MaxZoom = 4f
+private const val MaxZoom = 6f
 
 private val minLat = irelandOutline.minOf { it.latitude }
 private val maxLat = irelandOutline.maxOf { it.latitude }

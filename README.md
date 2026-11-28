@@ -11,7 +11,7 @@ No ads, no tracking, no accounts.
 
 ## Features
 
-- **24 stations**: 6 national (RTÉ Radio 1, 2FM, lyric fm, Raidió na Gaeltachta, Today FM, Newstalk) and 18 regional and local
+- **29 stations**: 6 national (RTÉ Radio 1, 2FM, lyric fm, Raidió na Gaeltachta, Today FM, Newstalk) and 23 regional and local
 - **Plays in the background**, with controls on the lock screen and in the notification
 - **Search** by station name or county
 - **Favourites**: tick a station to keep it on the Favourites tab
