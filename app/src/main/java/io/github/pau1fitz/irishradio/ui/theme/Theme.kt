@@ -1,4 +1,4 @@
-package io.github.pfitz1.irishradio.ui.theme
+package io.github.pau1fitz.irishradio.ui.theme
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.lightColorScheme
@@ -16,7 +16,6 @@ private val LightColorScheme = lightColorScheme(
     onSurfaceVariant = TextMuted,
     outline = CardBorder,
     outlineVariant = CardBorder,
-    inversePrimary = Mint,
 )
 
 @Composable

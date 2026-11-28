@@ -1,4 +1,4 @@
-package io.github.pfitz1.irishradio.ui.components
+package io.github.pau1fitz.irishradio.ui.components
 
 import android.util.Log
 import androidx.compose.foundation.background
@@ -17,7 +17,7 @@ private const val TAG = "StationLogo"
 @Composable
 fun StationLogo(name: String, logoUrl: String?, modifier: Modifier = Modifier) {
     if (logoUrl == null) {
-        LetterTile(name, modifier)
+        LogoPlaceholder(shimmer = false, modifier = modifier)
         return
     }
 
@@ -25,8 +25,8 @@ fun StationLogo(name: String, logoUrl: String?, modifier: Modifier = Modifier) {
         model = logoUrl,
         contentDescription = "$name logo",
         contentScale = ContentScale.Fit,
-        loading = { LetterTile(name) },
-        error = { LetterTile(name) },
+        loading = { LogoPlaceholder(shimmer = true) },
+        error = { LogoPlaceholder(shimmer = false) },
         onLoading = { Log.d(TAG, "LOADING $name") },
         onSuccess = { Log.d(TAG, "OK      $name from ${it.result.dataSource}") },
         onError = { Log.w(TAG, "FAILED  $name $logoUrl", it.result.throwable) },

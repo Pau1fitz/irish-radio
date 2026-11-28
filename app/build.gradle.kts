@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "io.github.pfitz1.irishradio"
+    namespace = "io.github.pau1fitz.irishradio"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "io.github.pfitz1.irishradio"
+        applicationId = "io.github.pau1fitz.irishradio"
         minSdk = 26
         targetSdk = 36
         versionCode = 1

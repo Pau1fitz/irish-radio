@@ -1,4 +1,4 @@
-package io.github.pfitz1.irishradio.ui.player
+package io.github.pau1fitz.irishradio.ui.player
 
 import android.app.Application
 import android.content.ComponentName
@@ -15,9 +15,9 @@ import androidx.media3.common.Player
 import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
 import com.google.common.util.concurrent.ListenableFuture
-import io.github.pfitz1.irishradio.data.Station
-import io.github.pfitz1.irishradio.playback.PlaybackService
-import io.github.pfitz1.irishradio.data.stations
+import io.github.pau1fitz.irishradio.data.Station
+import io.github.pau1fitz.irishradio.playback.PlaybackService
+import io.github.pau1fitz.irishradio.data.stations
 
 class PlayerViewModel(application: Application) : AndroidViewModel(application) {
 

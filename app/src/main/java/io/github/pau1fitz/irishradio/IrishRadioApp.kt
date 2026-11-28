@@ -1,4 +1,4 @@
-package io.github.pfitz1.irishradio
+package io.github.pau1fitz.irishradio
 
 import android.app.Application
 import coil.ImageLoader
@@ -25,7 +25,7 @@ class IrishRadioApp : Application(), ImageLoaderFactory {
                             chain.request().newBuilder()
                                 .header(
                                     "User-Agent",
-                                    "IrishRadio/1.0 (+https://github.com/pfitz1/irish-radio)"
+                                    "IrishRadio/1.0 (+https://github.com/pau1fitz/irish-radio)"
                                 )
                                 .build()
                         )

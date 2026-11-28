@@ -1,4 +1,4 @@
-package io.github.pfitz1.irishradio.playback
+package io.github.pau1fitz.irishradio.playback
 
 import android.content.Intent
 import androidx.media3.common.AudioAttributes

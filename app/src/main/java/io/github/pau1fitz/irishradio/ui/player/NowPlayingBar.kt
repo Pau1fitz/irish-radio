@@ -1,10 +1,12 @@
-package io.github.pfitz1.irishradio.ui.player
+package io.github.pau1fitz.irishradio.ui.player
 
 import androidx.compose.foundation.background
+import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -19,9 +21,12 @@ import androidx.compose.runtime.Composable
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
-import io.github.pfitz1.irishradio.data.Station
-import io.github.pfitz1.irishradio.ui.components.StationLogo
+import io.github.pau1fitz.irishradio.data.Station
+import io.github.pau1fitz.irishradio.ui.components.EqualiserBars
+import io.github.pau1fitz.irishradio.ui.components.StationLogo
 
 @Composable
 fun NowPlayingBar(
@@ -41,22 +46,45 @@ fun NowPlayingBar(
     ) {
         StationLogo(station.name, station.logoUrl)
         Spacer(Modifier.width(12.dp))
-        Text(
-            text = station.name,
-            color = MaterialTheme.colorScheme.inverseOnSurface,
-            style = MaterialTheme.typography.titleMedium,
+        Row(
             modifier = Modifier.weight(1f),
-        )
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            Column(modifier = Modifier.weight(1f, fill = false)) {
+                Text(
+                    text = station.name,
+                    color = MaterialTheme.colorScheme.inverseOnSurface,
+                    style = MaterialTheme.typography.titleMedium,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+                Text(
+                    text = if (station.national) "National" else station.location,
+                    color = MaterialTheme.colorScheme.inverseOnSurface.copy(alpha = 0.7f),
+                    style = MaterialTheme.typography.bodySmall,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
+            Spacer(Modifier.width(8.dp))
+            EqualiserBars(
+                isPlaying = isPlaying,
+            )
+        }
+        Spacer(Modifier.width(12.dp))
+
         IconButton(
             onClick = onTogglePlayPause,
             colors = IconButtonDefaults.iconButtonColors(
-                containerColor = MaterialTheme.colorScheme.inversePrimary,
+                containerColor = Color.White,
                 contentColor = MaterialTheme.colorScheme.inverseSurface,
             ),
+            modifier = Modifier.size(30.dp),
         ) {
             Icon(
                 imageVector = if (isPlaying) Icons.Filled.Pause else Icons.Filled.PlayArrow,
                 contentDescription = if (isPlaying) "Pause" else "Play",
+                modifier = Modifier.size(18.dp),
             )
         }
     }

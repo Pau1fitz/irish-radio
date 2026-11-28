@@ -1,4 +1,4 @@
-package io.github.pfitz1.irishradio.data
+package io.github.pau1fitz.irishradio.data
 
 data class Station(
     val id: String,
@@ -14,6 +14,8 @@ data class Station(
 private const val LOGOS = "https://pau1fitz.github.io/irish-radio-logos/logos"
 private const val TRITON = "https://playerservices.streamtheworld.com/api/livestream-redirect"
 
+// Coordinates are approximate town centres. Stations in the same town are
+// spread a few km apart so their map pins separate when you zoom in.
 val stations = listOf(
     // National
     Station("rte-radio-1", "RTÉ Radio 1", "Dublin", 53.3215, -6.2311,
@@ -42,19 +44,19 @@ val stations = listOf(
         logoUrl = "$LOGOS/newstalk.png"),
 
     // Regional & local
-    Station("fm104", "FM104", "Dublin", 53.3498, -6.2603,
+    Station("fm104", "FM104", "Dublin", 53.3900, -6.2600,
         streamUrl = "https://wg.cdn.tibus.net/fm104MP3128",
         logoUrl = "$LOGOS/fm104.png"),
-    Station("98fm", "98FM", "Dublin", 53.3498, -6.2603,
+    Station("98fm", "98FM", "Dublin", 53.3300, -6.3600,
         streamUrl = "https://live-bauerie.sharp-stream.com/98",
         logoUrl = "$LOGOS/98fm.png"),
-    Station("spin-1038", "SPIN 1038", "Dublin", 53.3498, -6.2603,
+    Station("spin-1038", "SPIN 1038", "Dublin", 53.3100, -6.1700,
         streamUrl = "https://live-bauerie.sharp-stream.com/SP",
         logoUrl = "$LOGOS/spin-1038.png"),
-    Station("cork-96fm", "Cork's 96FM", "Cork", 51.8985, -8.4756,
+    Station("cork-96fm", "Cork's 96FM", "Cork", 51.9100, -8.5200,
         streamUrl = "https://wg.cdn.tibus.net/96fm",
         logoUrl = "$LOGOS/cork-96fm.png"),
-    Station("red-fm", "Red FM", "Cork", 51.8985, -8.4756,
+    Station("red-fm", "Red FM", "Cork", 51.8700, -8.3800,
         streamUrl = "https://live-bauerie.sharp-stream.com/RED",
         logoUrl = "$LOGOS/red-fm.png"),
     Station("galway-bay-fm", "Galway Bay FM", "Galway", 53.2707, -9.0568,
