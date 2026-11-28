@@ -29,9 +29,7 @@ Favourites are stored only on your phone.
 
 ## Install
 
-Coming soon to [F-Droid](https://f-droid.org).
-
-Until then, you can build it yourself (see below).
+Available on [F-Droid](https://f-droid.org/packages/io.github.pau1fitz.irishradio/).
 
 ## Building from source
 
