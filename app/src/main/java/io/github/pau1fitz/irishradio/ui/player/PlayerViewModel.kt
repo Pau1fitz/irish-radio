@@ -11,6 +11,7 @@ import androidx.lifecycle.AndroidViewModel
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
 import androidx.media3.common.MimeTypes
+import androidx.media3.common.PlaybackException
 import androidx.media3.common.Player
 import androidx.media3.session.MediaController
 import androidx.media3.session.SessionToken
@@ -25,6 +26,8 @@ class PlayerViewModel(application: Application) : AndroidViewModel(application) 
         private set
     var isPlaying by mutableStateOf(false)
         private set
+    var errorMessage by mutableStateOf<String?>(null)
+        private set
 
     private var controller: MediaController? = null
     private val controllerFuture: ListenableFuture<MediaController>
@@ -36,6 +39,14 @@ class PlayerViewModel(application: Application) : AndroidViewModel(application) 
 
         override fun onMediaItemTransition(mediaItem: MediaItem?, reason: Int) {
             currentStation = stations.find { it.id == mediaItem?.mediaId }
+        }
+
+        override fun onPlayerError(error: PlaybackException) {
+            // Stream is down, or no internet. Show the play button again so the
+            // user can retry, and tell them what happened.
+            controller?.pause()
+            val name = currentStation?.name ?: "this station"
+            errorMessage = "Couldn't play $name. Check your connection and try again."
         }
     }
 
@@ -72,7 +83,17 @@ class PlayerViewModel(application: Application) : AndroidViewModel(application) 
 
     fun togglePlayPause() {
         val c = controller ?: return
-        if (c.playWhenReady) c.pause() else c.play()
+        if (c.playWhenReady) {
+            c.pause()
+        } else {
+            // After an error the player is idle and needs preparing again.
+            if (c.playbackState == Player.STATE_IDLE) c.prepare()
+            c.play()
+        }
+    }
+
+    fun clearError() {
+        errorMessage = null
     }
 
     override fun onCleared() {
